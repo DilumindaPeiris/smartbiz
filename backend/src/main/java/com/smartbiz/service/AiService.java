@@ -1,11 +1,11 @@
 package com.smartbiz.service;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
 import com.smartbiz.dto.ai.AiResponse;
 import com.smartbiz.entity.AiUsageLog;
 import com.smartbiz.repository.AiUsageLogRepository;
 import com.smartbiz.security.CustomUserDetails;
 import org.springframework.stereotype.Service;
+import tools.jackson.databind.ObjectMapper;
 
 import java.util.Map;
 

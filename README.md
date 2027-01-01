@@ -6,7 +6,7 @@ SmartBiz is a modern ERP-lite platform for small and medium business owners to m
 
 ```text
 smartbiz/
-├── backend/            # Spring Boot 3 (Java 21) REST API + JWT + MySQL + OpenAI
+├── backend/            # Spring Boot 4 (Java 25) REST API + JWT + MySQL + OpenAI
 ├── web/                # React (JavaScript + Vite + MUI) — Business Owner & Admin Panel
 ├── mobile/             # React Native (Expo + JavaScript) — On-the-go Inventory, Sales & AI Chat
 └── docker-compose.yml  # Local MySQL 8 database
@@ -14,7 +14,7 @@ smartbiz/
 
 ## Tech Stack
 
-- **Backend:** Java 21, Spring Boot 3, Spring Security (JWT), Spring Data JPA, MySQL 8
+- **Backend:** Java 25, Spring Boot 4, Spring Security (JWT), Spring Data JPA, MySQL 8
 - **Web Frontend:** React (JavaScript), Vite, Material UI (MUI), Recharts
 - **Mobile App:** React Native (Expo, JavaScript)
 - **AI Integration:** OpenAI API (Natural Language Insights, Email Composer, Invoice Summary, Social Media Posts)
